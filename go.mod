@@ -12,7 +12,7 @@ require (
 	github.com/diamondburned/gotk4-adwaita/pkg v0.0.0-20250703085337-e94555b846b6
 	github.com/diamondburned/gotk4/pkg v0.3.2-0.20250703063411-16654385f59a
 	github.com/inhies/go-bytesize v0.0.0-20220417184213-4913239db9cf
-	github.com/klauspost/compress v1.20.0
+	github.com/klauspost/compress v1.20.2
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sys v0.48.0
 	tailscale.com v1.104.2
